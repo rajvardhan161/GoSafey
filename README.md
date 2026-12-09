@@ -11,7 +11,7 @@
 
 ## 🚀 Project Overview
 
-GoSafey connects users with independent drivers ("Captains") for instant transit and doorstep parcel delivery. The platform operates on a centralized Node.js/Express API that handles real-time driver matching, secure payment gateways, push notifications, and strict safety protocols. 
+GoSafey connects users with independent drivers ("Captains") for instant transit and doorstep parcel delivery. The platform operates on a centralized Node.js/Express API that handles real-time driver matching, secure payment gateways, push notifications, and strict safety protocols.
 
 ### 🌟 Core Modules
 
@@ -66,5 +66,6 @@ Follow these steps to run the GoSafey ecosystem locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/gosafey.git
-cd gosafey
+git clone https://github.com/rajvardhan161/GoSafey.git
+cd GoSafey
+```
